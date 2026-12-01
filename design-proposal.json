@@ -1,0 +1,18 @@
+{
+  "site": "pravingodkhindi",
+  "industry": "classical-musician",
+  "style": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#46 Tactile / Textural UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"],
+    "interaction": ["#16 3D / Spatial UI", "#72 Scroll-Triggered Animation Design"]
+  },
+  "fonts": ["ZCOOL XiaoWei"],
+  "palette": ["#CF2435", "#000000", "#F5F0E8"],
+  "hero": "mirrored full-bleed bansuri performance portrait with vertically centered typography and a horizontal, glowing, pointer-responsive 3D flute below the name",
+  "sections": ["cinematic split hero", "offset portrait biography with music links", "dark milestone constellation with tilt cards", "performance film frame", "interactive four-disc course selector", "asymmetric photo mosaic with lightbox", "compact booking panel and short footer"],
+  "motifs": ["bansuri finger-hole circles", "fine musical staff lines", "red wordmark geometry"],
+  "components": ["SpatialFlute", "MilestoneDeck", "ClassSelector", "GalleryLightbox", "FooterHeight"],
+  "header": "sticky black, original wordmark left, sentence-case navigation right",
+  "footer": "single compact black band with wordmark, contact and internal navigation"
+}

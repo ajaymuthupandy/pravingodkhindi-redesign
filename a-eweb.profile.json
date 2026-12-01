@@ -1,0 +1,56 @@
+{
+  "site": "pravingodkhindi",
+  "originalUrl": "https://pravingodkhindi.in",
+  "originalDomain": "pravingodkhindi.in",
+  "siteType": "single-page",
+  "industry": "classical-musician",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "ZCOOL XiaoWei",
+    "allowed": ["ZCOOL XiaoWei"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#CF2435", "#000000"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": ["#gallery"]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#46 Tactile / Textural UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"],
+    "interaction": ["#16 3D / Spatial UI", "#72 Scroll-Triggered Animation Design"]
+  },
+  "notes": [
+    "Original ZCOOL XiaoWei display font used across the complete site.",
+    "All photography and the wordmark are downloaded from the original website at full resolution.",
+    "No pinned sections; 3D and parallax motion stay clipped inside each section.",
+    "GSAP drives parallax, heading masks, media masks and the hero flute's pointer-responsive depth; Framer Motion drives menu, class and modal transitions."
+  ]
+}
